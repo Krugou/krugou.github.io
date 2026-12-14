@@ -8,7 +8,7 @@
     "export": "tsx export-data.ts"
   },
   "dependencies": {
-    "firebase-admin": "^14.5.1",
+    "firebase-admin": "^14.6.0",
     "dotenv": "^18.0.10",
     "tsx": "^4.23.15"
   },
