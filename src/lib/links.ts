@@ -203,17 +203,6 @@ export const projects: ProjectLink[] = [
     },
     tags: ['JavaScript', 'Three.js'],
   },
-  {
-    title: 'Karvaamokuja Menu',
-    url: 'https://krugou.github.io/karvaamomenu/',
-    icon: icon('icons/karvaamomenu.svg'),
-    repo: 'https://github.com/Krugou/karvaamomenu',
-    description: {
-      en: 'Weekly restaurant menu with a standard and a 3D version.',
-      fi: 'Ravintolan viikkolista, saatavilla tavallisena ja 3D-versiona.',
-    },
-    tags: ['JavaScript'],
-  },
 ];
 
 /** Remaining social links, shown after the projects */
