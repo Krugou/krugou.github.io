@@ -104,6 +104,116 @@ export const projects: ProjectLink[] = [
     },
     tags: ['TypeScript', 'Sauna'],
   },
+  {
+    title: 'Count Those Numbers',
+    url: 'https://krugou.github.io/countthosenumbers/',
+    icon: icon('icons/countthosenumbers.svg'),
+    repo: 'https://github.com/Krugou/countthosenumbers',
+    description: {
+      en: 'Memory game where you remember and calculate number sequences, with 3D number visuals.',
+      fi: 'Muistipeli, jossa muistat ja lasket lukujonoja, ja lukujen visualisointi on 3D-muotoinen.',
+    },
+    tags: ['React', 'TypeScript', 'Three.js'],
+  },
+  {
+    title: 'Shoe Size Converter',
+    url: 'https://krugou.github.io/shoesizecharter/',
+    icon: icon('icons/shoesizecharter.svg'),
+    repo: 'https://github.com/Krugou/shoesizecharter',
+    description: {
+      en: 'Converts shoe sizes between EU, US, UK, centimetres and inches.',
+      fi: 'Muuntaa kenkäkoot EU-, US-, UK-, senttimetri- ja tuumakokojen välillä.',
+    },
+    tags: ['React', 'TypeScript', 'Material UI'],
+  },
+  {
+    title: 'The Hunt for the Red Coffee Machine',
+    url: 'https://thehuntfortheredcoffeemachine.web.app',
+    icon: icon('icons/thehuntfortheredcoffeemachine.svg'),
+    repo: 'https://github.com/Krugou/thehuntfortheredcoffeemachine',
+    description: {
+      en: 'Browser game about hunting down a missing red coffee machine, with 3D assets.',
+      fi: 'Selainpeli, jossa etsitään kadonnutta punaista kahvikonetta, ja mukana on 3D-mallit.',
+    },
+    tags: ['JavaScript', 'Game'],
+  },
+  {
+    title: 'Cosmos DB Schema Migration',
+    url: 'https://krugou.github.io/nosqldatastructure/',
+    icon: icon('icons/nosqldatastructure.svg'),
+    repo: 'https://github.com/Krugou/nosqldatastructure',
+    description: {
+      en: 'Interactive 3D explanation of schema evolution in Azure Cosmos DB.',
+      fi: 'Interaktiivinen 3D-selitys Azure Cosmos DB -tietokannan skeemamuutoksista.',
+    },
+    tags: ['Three.js', 'Azure Cosmos DB'],
+  },
+  {
+    title: 'Coming Soon',
+    url: 'https://krugou.github.io/comingsoon/',
+    icon: icon('icons/comingsoon.svg'),
+    repo: 'https://github.com/Krugou/comingsoon',
+    description: {
+      en: 'A "coming soon" page where the 3D text explodes on click, tap or keypress.',
+      fi: 'Pian tulossa -sivu, jossa 3D-teksti räjähtää klikatessa, napauttaessa tai näppäintä painettaessa.',
+    },
+    tags: ['Three.js', 'NodeCG'],
+  },
+  {
+    title: 'Vue Feature Lab',
+    url: 'https://krugou.github.io/vuejs/',
+    icon: icon('icons/vuejs.svg'),
+    repo: 'https://github.com/Krugou/vuejs',
+    description: {
+      en: 'Interactive showcase of Vue 3 core features: refs, computed values, watchers and props.',
+      fi: 'Interaktiivinen esittely Vue 3:n ydinominaisuuksista: refeistä, computed-arvoista, watchereista ja propseista.',
+    },
+    tags: ['Vue 3', 'JavaScript'],
+  },
+  {
+    title: 'Easy Tailwind Animations',
+    url: 'https://krugou.github.io/easytailwindanimations/',
+    icon: icon('icons/easytailwindanimations.svg'),
+    repo: 'https://github.com/Krugou/easytailwindanimations',
+    description: {
+      en: 'Animation playground with categorised Tailwind CSS animations you can copy.',
+      fi: 'Animaatiopelikenttä, jossa on luokiteltuja Tailwind CSS -animaatioita kopioitaviksi.',
+    },
+    tags: ['Next.js', 'Tailwind'],
+  },
+  {
+    title: 'Border & Shadows',
+    url: 'https://krugou.github.io/bordershadows/',
+    icon: icon('icons/bordershadows.svg'),
+    repo: 'https://github.com/Krugou/bordershadows',
+    description: {
+      en: 'Showcase of advanced border and shadow effects built with Tailwind CSS.',
+      fi: 'Esittely kehittyneistä reuna- ja varjotehosteista, tehty Tailwind CSS:llä.',
+    },
+    tags: ['React', 'Vite', 'Tailwind'],
+  },
+  {
+    title: '3D Modeling and MR Apps',
+    url: 'https://krugou.github.io/3DModelingAndMRApps/webBuild/',
+    icon: icon('icons/3dmodelingandmrapps.svg'),
+    repo: 'https://github.com/Krugou/3DModelingAndMRApps',
+    description: {
+      en: '3D model viewer and mixed reality app built with Three.js.',
+      fi: '3D-mallien katselin ja sekoitetun todellisuuden sovellus, tehty Three.js:llä.',
+    },
+    tags: ['JavaScript', 'Three.js'],
+  },
+  {
+    title: 'Karvaamokuja Menu',
+    url: 'https://krugou.github.io/karvaamomenu/',
+    icon: icon('icons/karvaamomenu.svg'),
+    repo: 'https://github.com/Krugou/karvaamomenu',
+    description: {
+      en: 'Weekly restaurant menu with a standard and a 3D version.',
+      fi: 'Ravintolan viikkolista, saatavilla tavallisena ja 3D-versiona.',
+    },
+    tags: ['JavaScript'],
+  },
 ];
 
 /** Remaining social links, shown after the projects */

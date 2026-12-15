@@ -10,7 +10,7 @@ This repository (`socials`) is a personal portfolio and socials website built wi
 - **Build Tool**: Vite.
 - **Language**: TypeScript.
 - **Styling**: Tailwind CSS (v3). Configured with `typography`, `forms`, `container-queries`, and `aspect-ratio` plugins.
-- **Backend/Services**: Firebase (Analytics, Firestore) for visitor tracking.
+- **Backend/Services**: Firebase (Firestore) for visitor tracking.
 - **Utilities**: `lodash-es` for utility functions (e.g., throttling).
 
 ## Directory Structure

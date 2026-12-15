@@ -8,7 +8,7 @@ It lists social profiles, a featured project (AuroraWatcher) and an accordion of
 
 - SvelteKit 2 and Svelte 5 (runes), prerendered to static files with `adapter-static`
 - Tailwind CSS 4
-- Firebase: anonymous page-view logging to Firestore and Analytics
+- Firebase Firestore: anonymous page-view logging
 - Playwright and axe for smoke and accessibility tests
 - Prettier and oxlint, enforced by a Husky pre-commit hook
 
@@ -54,7 +54,7 @@ The dev server runs at http://localhost:3000.
 
 ## Privacy
 
-The site logs one anonymous record per browser session to Firestore: timestamp, page path, referrer origin and a two-letter language code. There is no visitor ID and no device or location data. Firebase Analytics also loads. The weather in the navigation uses a fixed location (Espoo), so no geolocation permission is requested.
+The site logs one anonymous record per browser session to Firestore: timestamp, page path, referrer origin and a two-letter language code. There is no visitor ID and no device or location data. Firebase Analytics is not used, so there are no Google Analytics cookies and no consent banner is needed. The weather in the navigation uses a fixed location (Espoo), so no geolocation permission is requested.
 
 Deploy updated rules with `firebase deploy --only firestore:rules` after changing `firestore.rules`.
 
