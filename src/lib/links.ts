@@ -138,6 +138,17 @@ export const projects: ProjectLink[] = [
     tags: ['JavaScript', 'Game'],
   },
   {
+    title: 'The Hunt for the Red Coffee Machine 2',
+    url: 'https://krugou.github.io/thehuntfortheredcoffeemachine2/',
+    icon: icon('icons/thehuntfortheredcoffeemachine2.svg'),
+    repo: 'https://github.com/Krugou/thehuntfortheredcoffeemachine2',
+    description: {
+      en: 'Sequel: the red coffee machine grew legs. Chase it up five floors, armed with a portafilter.',
+      fi: 'Jatko: punainen kahvikone kasvoi jalat. Aja sitä viiden kerroksen läpi portafilter kädessä.',
+    },
+    tags: ['JavaScript', 'Three.js', 'Game'],
+  },
+  {
     title: 'Cosmos DB Schema Migration',
     url: 'https://krugou.github.io/nosqldatastructure/',
     icon: icon('icons/nosqldatastructure.svg'),
@@ -202,6 +213,17 @@ export const projects: ProjectLink[] = [
       fi: '3D-mallien katselin ja sekoitetun todellisuuden sovellus, tehty Three.js:llä.',
     },
     tags: ['JavaScript', 'Three.js'],
+  },
+  {
+    title: 'Music Maker',
+    url: 'https://krugou.github.io/music-maker/',
+    icon: icon('icons/musicmaker.svg'),
+    repo: 'https://github.com/Krugou/music-maker',
+    description: {
+      en: 'Browser sound lab to shape bass, lead, keys and pad sounds and hear them in a beat. Learn songs in 3D, installable and works offline.',
+      fi: 'Selainpohjainen äänilaboratorio bass-, lead-, keys- ja pad-äänien muokkaamiseen ja kuunteluun biitissä. Opi kappaleita 3D-näkymissä, asennettava ja toimii offline-tilassa.',
+    },
+    tags: ['React', 'Three.js', 'PWA'],
   },
 ];
 
