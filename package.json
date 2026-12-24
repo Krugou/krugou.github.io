@@ -1,75 +1,45 @@
 {
-  "name": "the_immigrants",
-  "version": "1.7.1",
-  "type": "module",
-  "private": true,
-  "description": "",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/krugou/krugou.github.io.git"
-  },
-  "workspaces": [
-    "frontend",
-    "backend"
-  ],
+  "name": "social",
+  "version": "0.0.1",
   "scripts": {
-    "preinstall": "echo '📦 Installing dependencies...'",
-    "postinstall": "echo '✅ Dependencies installed successfully!'",
-    "master:install": "npm install && npm --workspace=frontend install && npm --workspace=backend install && npm run master:check-unused",
-    "master:check-unused": "npx depcheck ./frontend && npx depcheck ./backend && npx depcheck .",
-    "master:lint": "npm --workspace=frontend run lint && npm --workspace=backend run lint",
-    "master:format": "npm --workspace=frontend run format && npm --workspace=backend run format",
-    "dev": "concurrently --names \"SERVER,WEB\" --prefix-colors \"blue,magenta\" \"npm run server\" \"npm run dev:web\"",
-    "dev:web": "npm --workspace=frontend run dev",
-    "server": "npm --workspace=backend run dev",
-    "dev:https": "npm --workspace=backend run dev:https",
-    "dev:admin": "npm run dev & start http://localhost:3001/admin",
-    "build": "npm --workspace=frontend run build",
-    "start": "npm --workspace=backend run start",
-    "start:https": "npm --workspace=backend run start:https",
-    "lint": "npm run lint --workspace=frontend",
-    "lint:quiet": "npm run lint:quiet --workspace=frontend",
+    "start": "npm run dev",
+    "dev": "vite dev --open --port 3000 --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "format": "prettier --write .",
-    "check": "tsc --noEmit",
-    "test": "npm run test --workspace=frontend",
-    "test:unit": "npm run test:unit --workspace=frontend",
-    "test:watch": "npm run test:watch --workspace=frontend",
-    "test:coverage": "npm run test:coverage --workspace=frontend",
-    "test:e2e": "npm run test:e2e --workspace=frontend",
-    "check:i18n": "npm --workspace=frontend run check:i18n",
-    "export:events": "npm --workspace=backend run export:events",
-    "fetch:events": "npm --workspace=backend run fetch:events",
-    "generate:icons": "npm --workspace=frontend run generate:icons",
-    "certs:generate": "mkdir -p certs && openssl req -x509 -newkey rsa:2048 -keyout certs/localhost-key.pem -out certs/localhost.pem -days 365 -nodes -subj \"/CN=localhost\"",
+    "lint": "prettier --check . && oxlint .",
+    "test": "playwright test",
+    "test:install": "playwright install --with-deps chromium",
     "prepare": "husky",
-    "release": "semantic-release",
-    "deploy:hosting": "firebase deploy --only hosting"
+    "export:local": "npm run export --prefix admin && npm run format && git add visitors.json visitors.html DATA_REPORT.md && git commit -m \"chore: update local data export\" && git push"
   },
-  "lint-staged": {
-    "*.txt": [
-      "git rm --cached",
-      "rm -f"
-    ],
-    "*.{ts,tsx,js,jsx}": [
-      "eslint --fix --quiet",
-      "prettier --write"
-    ],
-    "*.{json,css,md}": [
-      "prettier --write"
-    ]
-  },
-  "dependencies": {},
+  "type": "module",
   "devDependencies": {
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/git": "^10.0.1",
-    "@semantic-release/npm": "^13.1.4",
-    "concurrently": "^9.2.1",
-    "cross-env": "^10.1.0",
-    "eslint": "^10",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@sveltejs/adapter-auto": "^10.0.0",
+    "@sveltejs/adapter-static": "4.0.1",
+    "@sveltejs/kit": "3.5.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@tailwindcss/forms": "0.5.11",
+    "@tailwindcss/typography": "0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
     "husky": "^9.1.7",
-    "lint-staged": "^16.2.7",
-    "prettier": "^3.0.0",
-    "semantic-release": "^25.0.3",
-    "typescript": "^5.9.3"
+    "oxlint": "^1.98.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "svelte": "^5.62.0",
+    "svelte-check": "^4.8.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "firebase": "^13.5.1"
   }
 }

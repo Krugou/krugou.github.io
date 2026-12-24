@@ -1,9 +1,1 @@
-# Default owner for everything in the repo
-* @krugou
-
-# Repo automation and dependency configuration
-/.github/ @krugou
-/.github/dependabot.yml @krugou
-/package.json @krugou
-/package-lock.json @krugou
-/.gitmodules @krugou
+* @Krugou
