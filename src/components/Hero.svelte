@@ -29,7 +29,7 @@
 <svelte:window bind:scrollY />
 
 <div
-  class="perspective relative m-8 rounded-2xl text-center shadow-xl"
+  class="perspective relative mx-0 mt-6 mb-8 text-center sm:mx-8"
   class:bg-white-10={!$isDarkMode}
   role="region"
   aria-label="Introduction"

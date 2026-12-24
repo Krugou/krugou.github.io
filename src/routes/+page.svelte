@@ -52,9 +52,9 @@
 </svelte:head>
 
 <div class="flex min-h-full flex-col">
-  <div class="flex-1 px-4 py-16">
+  <div class="flex-1 px-4 py-8 md:py-12">
     <div
-      class="bg-card/80 border-border relative mx-auto max-w-xl overflow-hidden rounded-2xl border p-8 shadow-2xl backdrop-blur-lg"
+      class="bg-card/80 border-border relative mx-auto max-w-xl overflow-hidden rounded-2xl border p-4 shadow-2xl backdrop-blur-lg sm:p-8"
       role="presentation"
       bind:this={container}
       onmousemove={handleMouseMove}

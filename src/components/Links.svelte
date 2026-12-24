@@ -27,47 +27,31 @@
   });
 </script>
 
-{#snippet socialRow(link: SocialLink, index: number)}
+{#snippet socialRow(link: SocialLink, index: number, stacked: boolean)}
   <a
     href={link.url}
     target="_blank"
     rel="noopener noreferrer"
     in:fly={{y: 20, duration: motionDuration(1000), delay: motionDuration(index * 100)}}
-    class="group relative block overflow-hidden rounded-lg border p-2 text-center backdrop-blur-sm transition-all duration-300 md:p-4"
+    class="group hover:border-primary block rounded-lg border bg-white/5 p-3 text-center backdrop-blur-sm transition-all duration-300 hover:bg-white/10"
     class:text-foreground={$isDarkMode}
     class:text-white={!$isDarkMode}
     class:border-border={$isDarkMode}
     class:border-white-10={!$isDarkMode}
   >
-    <div
-      class="relative z-10 flex items-center justify-center space-x-2 transition-transform duration-300 motion-safe:group-hover:scale-105"
-    >
-      <img
-        src={link.icon}
-        alt=""
-        width="24"
-        height="24"
-        class="h-6 w-6 invert transition-transform duration-300 motion-safe:group-hover:rotate-12"
-        loading="lazy"
-      />
+    <div class="flex items-center justify-center gap-2 {stacked ? 'flex-col sm:flex-row' : ''}">
+      <img src={link.icon} alt="" width="24" height="24" class="h-6 w-6 invert" loading="lazy" />
       <span class="text-sm md:text-base">{link.title}</span>
     </div>
-    <div
-      class="absolute inset-0 -z-10 bg-gradient-to-r opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-      class:from-primary-10={$isDarkMode}
-      class:to-secondary-10={$isDarkMode}
-      class:from-purple-500-10={!$isDarkMode}
-      class:to-blue-500-10={!$isDarkMode}
-    ></div>
   </a>
 {/snippet}
 
 {#snippet projectCard(project: ProjectLink, index: number, featured: boolean)}
   <div
     in:fly={{y: 20, duration: motionDuration(1000), delay: motionDuration(index * 100)}}
-    class="group relative overflow-hidden rounded-lg border text-left backdrop-blur-sm transition-all duration-300"
-    class:ring-2={featured}
-    class:ring-purple-400={featured}
+    class="group hover:border-primary relative overflow-hidden rounded-lg border bg-white/5 text-left backdrop-blur-sm transition-all duration-300 hover:bg-white/10"
+    class:ring-1={featured}
+    class:ring-primary={featured}
     class:shadow-lg={featured}
     class:text-foreground={$isDarkMode}
     class:text-white={!$isDarkMode}
@@ -130,7 +114,7 @@
 
 <div
   bind:this={container}
-  class="relative space-y-4 rounded-2xl p-4 shadow-xl"
+  class="relative space-y-4 sm:px-4"
   class:bg-white-10={!$isDarkMode}
   role="region"
   aria-label="Links"
@@ -139,9 +123,11 @@
     {#if Overlay && container}
       <Overlay {container} />
     {/if}
-    {#each primaryLinks as link, i (link.title)}
-      {@render socialRow(link, i)}
-    {/each}
+    <div class="grid grid-cols-3 gap-3">
+      {#each primaryLinks as link, i (link.title)}
+        {@render socialRow(link, i, true)}
+      {/each}
+    </div>
 
     <div class="space-y-4">
       {@render projectCard(featuredProject, primaryLinks.length, true)}
@@ -151,7 +137,7 @@
         aria-expanded={projectsOpen}
         aria-controls="projects-panel"
         onclick={() => (projectsOpen = !projectsOpen)}
-        class="flex w-full items-center justify-between rounded-lg border p-2 text-sm backdrop-blur-sm transition-all duration-300 md:p-4 md:text-base"
+        class="flex w-full items-center justify-between rounded-lg border bg-white/5 p-3 text-sm backdrop-blur-sm transition-all duration-300 hover:bg-white/10 md:p-4 md:text-base"
         class:text-foreground={$isDarkMode}
         class:text-white={!$isDarkMode}
         class:border-border={$isDarkMode}
@@ -186,9 +172,11 @@
       {/if}
     </div>
 
-    {#each otherLinks as link, i (link.title)}
-      {@render socialRow(link, primaryLinks.length + 1 + i)}
-    {/each}
+    <div class="grid grid-cols-2 gap-3">
+      {#each otherLinks as link, i (link.title)}
+        {@render socialRow(link, primaryLinks.length + 1 + i, false)}
+      {/each}
+    </div>
   {:else}
     <div
       class="h-[68px] animate-pulse rounded-lg"

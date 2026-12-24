@@ -19,7 +19,15 @@
 
   --color-muted: #a1a1aa;
   --color-foreground: #f4f4f5;
-  --color-border: #27272a;
+  --color-border: #3b3850;
+  --color-card: #20202c;
+}
+
+/* Page background: a soft violet glow behind the top of the page */
+.page-background {
+  background:
+    radial-gradient(60rem 36rem at 50% 0, rgb(109 40 217 / 0.28), transparent 70%),
+    var(--color-background);
 }
 
 /* Keyboard focus indicator for links, buttons and cards */

@@ -72,16 +72,16 @@
 </script>
 
 <nav
-  class="sticky top-0 z-50 border-b border-white/10 bg-gradient-to-br from-purple-500/90 to-blue-900/90 p-6 text-white shadow-xl backdrop-blur-md"
+  class="sticky top-0 z-50 border-b border-white/10 bg-gradient-to-r from-purple-800/90 to-blue-900/90 px-4 py-3 text-white shadow-lg backdrop-blur-md md:px-6"
   aria-label="Main navigation"
 >
   <div class="container mx-auto flex max-w-7xl items-center justify-between">
-    <ul class="flex items-center space-x-8">
+    <ul class="flex items-center space-x-3 md:space-x-8">
       {#each NAV_LINKS as link (link.href)}
         <li>
           <a
             href={getUrl(link.href, link.external)}
-            class="group text-base font-bold tracking-wide md:text-xl"
+            class="group block py-2 text-xs font-semibold sm:text-sm md:text-base"
             aria-label={$t.nav.links[link.id].ariaLabel}
             title={$t.nav.links[link.id].ariaLabel}
             onclick={() => handleNavClick(link)}
@@ -92,9 +92,7 @@
                 }
               : {}}
           >
-            <span
-              class="bg-gradient-to-r from-white to-yellow-300 bg-clip-text text-[0.6rem] break-all text-transparent transition-all duration-300 ease-in-out hover:from-yellow-300 hover:to-white md:text-base"
-            >
+            <span class="transition-colors duration-300 group-hover:text-yellow-300">
               {$t.nav.links[link.id].text}
             </span>
             <span
@@ -111,7 +109,7 @@
           href="https://github.com/krugou"
           target="_blank"
           rel="noopener noreferrer"
-          class="flex h-10 w-full items-center justify-center rounded-full bg-white/10 p-1 transition-all duration-300 hover:bg-white/20 motion-safe:hover:scale-110 md:h-16 md:p-3"
+          class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/10 transition-colors duration-300 hover:bg-white/20"
           aria-label={$t.nav.github}
           title={$t.nav.github}
         >
@@ -126,13 +124,13 @@
         <button
           type="button"
           onclick={toggleLanguage}
-          class="rounded-lg bg-white/10 p-1 font-bold transition-all hover:bg-white/20 md:px-4 md:py-2"
+          class="h-10 min-w-10 rounded-lg bg-white/10 px-2 text-sm font-semibold transition-colors duration-300 hover:bg-white/20"
           title={$t.nav.switchLanguage}
         >
           {$t.nav.languageButton}<span class="sr-only"> – {$t.nav.switchLanguage}</span>
         </button>
       </li>
-      <li>
+      <li class="hidden sm:block">
         {#if weatherLoading}
           <span class="ml-2 animate-pulse text-xs">{$t.nav.weatherLoading}</span>
         {:else if weatherError}
@@ -142,9 +140,8 @@
             class="ml-2 flex items-center text-xs"
             title="{weather.location}: {weather.description}"
           >
-            <span class="mx-1">|</span>
             <span>{weather.temperature.toFixed(1)}°C</span>
-            <span class="mx-1">|</span>
+            <span class="mx-1" aria-hidden="true">·</span>
             <span class="capitalize">{weather.description}</span>
           </span>
         {/if}

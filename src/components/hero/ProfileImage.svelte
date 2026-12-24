@@ -10,9 +10,9 @@
 {#if visible}
   <div
     in:fly={{y: 50, duration: motionDuration(1000)}}
-    class="relative mx-auto mb-6 h-32 w-32 overflow-hidden rounded-full ring-4 transition-transform motion-safe:hover:scale-105"
-    class:ring-purple-500-50={$isDarkMode}
-    class:ring-purple-500-30={!$isDarkMode}
+    class="relative mx-auto mb-6 h-32 w-32 overflow-hidden rounded-full border-4 transition-transform motion-safe:hover:scale-105"
+    class:border-primary={$isDarkMode}
+    class:border-white-10={!$isDarkMode}
     class:bg-white-10={!$isDarkMode}
   >
     <img
