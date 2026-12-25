@@ -39,7 +39,7 @@ The dev server runs at http://localhost:3000.
 - `src/lib/links.ts`: all link and project content (titles, URLs, descriptions, tags). Edit this to add or change a link.
 - `src/lib/i18n.ts`: every UI string in English and Finnish. `src/lib/stores.ts` holds the selected language.
 - `src/components/`: `Nav`, `Hero`, `Links`, `Footer` and the decorative particle layers (loaded lazily).
-- `src/routes/`: home page, `/repositories` (GitHub repo list, cached per session) and the error page.
+- `src/routes/`: home page, `/projects` (projects grouped as memory games, games, Lively wallpapers and other, with longer descriptions), `/repositories` (GitHub repo list, cached per session) and the error page.
 - `src/hooks.server.ts`: adds the canonical URL, `og:url` and Person structured data at build time.
 - `static/`: icons (self-hosted under `static/icons/`), Open Graph image, `robots.txt`, `sitemap.xml`, web manifest.
 - `tests/`: Playwright tests.
@@ -48,7 +48,7 @@ The dev server runs at http://localhost:3000.
 
 ## Adding a project
 
-1. Add an entry to `projects` in `src/lib/links.ts` with an English and Finnish description and a few tags.
+1. Add an entry to `projects` in `src/lib/links.ts` with a `category`, an English and Finnish description (optionally longer `details`) and a few tags.
 2. Save its icon in `static/icons/` and reference it with the `icon()` helper.
 3. Run `npm run lint && npm run check && npm test`.
 

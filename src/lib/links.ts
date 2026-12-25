@@ -33,6 +33,7 @@ export const featuredProject: ProjectLink = {
     en: 'Aurora forecasts, magnetic data and live observatory cameras for Finland, with a Discord bot.',
     fi: 'Revontuliennusteet, magneettikenttädata ja observatorioiden livekamerat Suomesta sekä Discord-botti.',
   },
+  category: 'other',
   tags: ['React', 'TypeScript', 'Vite', 'Discord bot'],
 };
 
@@ -47,6 +48,11 @@ export const projects: ProjectLink[] = [
       en: 'Event-driven incremental game: grow a population from caves to space stations.',
       fi: 'Tapahtumavetoinen kasvatuspeli: kasvata väestöä luolista avaruusasemille.',
     },
+    category: 'games',
+    details: {
+      en: 'Start in the caves and grow your population through events, expand your territory and eventually colonise space.',
+      fi: 'Aloita luolista, kasvata väestöäsi tapahtumien avulla, laajenna aluettasi ja asuta lopulta avaruus.',
+    },
     tags: ['Next.js', 'React', 'Firebase'],
   },
   {
@@ -58,6 +64,7 @@ export const projects: ProjectLink[] = [
       en: 'Live reservation schedules for Espoo swimming halls, so you can see when a pool is free.',
       fi: 'Espoon uimahallien varaustilanne livenä, jotta näet milloin allas on vapaana.',
     },
+    category: 'other',
     tags: ['Next.js', 'TypeScript', 'Tailwind'],
   },
   {
@@ -69,6 +76,7 @@ export const projects: ProjectLink[] = [
       en: 'Real-time fuel prices for the Helsinki region with a station map and price history.',
       fi: 'Pääkaupunkiseudun polttoaineiden hinnat reaaliajassa, asemakartta ja hintahistoria.',
     },
+    category: 'other',
     tags: ['React', 'Firebase', 'Puppeteer'],
   },
   {
@@ -80,6 +88,7 @@ export const projects: ProjectLink[] = [
       en: 'Hourly wage calculator with Finnish net-pay estimates. Installable and works offline.',
       fi: 'Tuntipalkkalaskuri suomalaisilla nettopalkka-arvioilla. Asennettava ja toimii offline-tilassa.',
     },
+    category: 'other',
     tags: ['Svelte', 'TypeScript', 'PWA'],
   },
   {
@@ -90,6 +99,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Browser game about clearing overgrown lakes with a harvesting boat and upgrading your fleet.',
       fi: 'Selainpeli, jossa raivataan umpeenkasvaneita järviä ruoppausveneellä ja päivitetään kalustoa.',
+    },
+    category: 'games',
+    details: {
+      en: 'Pilot a harvesting boat on overgrown lakes, sell each load at the harbour and buy upgrades, collector bots and ferries. 100 campaign lakes, then endless random ones.',
+      fi: 'Ohjaa niittovenettä umpeenkasvaneilla järvillä, myy lastit satamassa ja osta päivityksiä, keräilybotteja ja lauttoja. Sata kampanjajärveä ja niiden jälkeen loputtomasti satunnaisia.',
     },
     tags: ['Three.js', 'TypeScript', 'Game'],
   },
@@ -102,6 +116,7 @@ export const projects: ProjectLink[] = [
       en: 'Full-screen wall of Finnish traffic cameras from Digitraffic, by city.',
       fi: 'Koko näytön seinä Digitrafficin liikennekameroista kaupungeittain.',
     },
+    category: 'other',
     tags: ['React', 'Vite', 'Tailwind'],
   },
   {
@@ -113,6 +128,7 @@ export const projects: ProjectLink[] = [
       en: 'Average cost of a sauna session in Finland, calculated from spot electricity prices.',
       fi: 'Saunomisen keskimääräinen hinta Suomessa pörssisähkön hinnoista laskettuna.',
     },
+    category: 'other',
     tags: ['TypeScript', 'Sauna'],
   },
   {
@@ -123,6 +139,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Memory game where you remember and calculate number sequences, with 3D number visuals.',
       fi: 'Muistipeli, jossa muistat ja lasket lukujonoja, ja lukujen visualisointi on 3D-muotoinen.',
+    },
+    category: 'memory',
+    details: {
+      en: 'Remember and calculate number sequences that keep getting faster. Three difficulty levels and three visual styles, works on phones and desktops, playable offline, with your top 10 scores kept on the device.',
+      fi: 'Muista ja laske lukujonoja, jotka nopeutuvat koko ajan. Kolme vaikeustasoa ja kolme tyyliä, toimii puhelimella ja tietokoneella myös offline-tilassa. Kymmenen parasta tulosta tallentuvat laitteelle.',
     },
     tags: ['React', 'TypeScript', 'Three.js'],
   },
@@ -135,6 +156,7 @@ export const projects: ProjectLink[] = [
       en: 'Converts shoe sizes between EU, US, UK, centimetres and inches.',
       fi: 'Muuntaa kenkäkoot EU-, US-, UK-, senttimetri- ja tuumakokojen välillä.',
     },
+    category: 'other',
     tags: ['React', 'TypeScript', 'Material UI'],
   },
   {
@@ -145,6 +167,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Browser game about hunting down a missing red coffee machine, with 3D assets.',
       fi: 'Selainpeli, jossa etsitään kadonnutta punaista kahvikonetta, ja mukana on 3D-mallit.',
+    },
+    category: 'games',
+    details: {
+      en: 'A VR game where you teleport around a campus and click a coffee machine.',
+      fi: 'VR-peli, jossa teleporttaat ympäri kampusta ja klikkaat kahvinkeitintä.',
     },
     tags: ['JavaScript', 'Game'],
   },
@@ -157,6 +184,11 @@ export const projects: ProjectLink[] = [
       en: 'Sequel: the red coffee machine grew legs. Chase it up five floors, armed with a portafilter.',
       fi: 'Jatko: punainen kahvikone kasvoi jalat. Aja sitä viiden kerroksen läpi portafilter kädessä.',
     },
+    category: 'games',
+    details: {
+      en: 'The same four floors are back, but now the machine runs. Play with keyboard and mouse, touch, VR or a gamepad.',
+      fi: 'Samat neljä kerrosta palaavat, mutta nyt keitin juoksee karkuun. Pelaa näppäimistöllä ja hiirellä, kosketuksella, VR:llä tai peliohjaimella.',
+    },
     tags: ['JavaScript', 'Three.js', 'Game'],
   },
   {
@@ -168,6 +200,7 @@ export const projects: ProjectLink[] = [
       en: 'Interactive 3D explanation of schema evolution in Azure Cosmos DB.',
       fi: 'Interaktiivinen 3D-selitys Azure Cosmos DB -tietokannan skeemamuutoksista.',
     },
+    category: 'other',
     tags: ['Three.js', 'Azure Cosmos DB'],
   },
   {
@@ -179,6 +212,7 @@ export const projects: ProjectLink[] = [
       en: 'A "coming soon" page where the 3D text explodes on click, tap or keypress.',
       fi: 'Pian tulossa -sivu, jossa 3D-teksti räjähtää klikatessa, napauttaessa tai näppäintä painettaessa.',
     },
+    category: 'other',
     tags: ['Three.js', 'NodeCG'],
   },
   {
@@ -190,6 +224,7 @@ export const projects: ProjectLink[] = [
       en: 'Interactive showcase of Vue 3 core features: refs, computed values, watchers and props.',
       fi: 'Interaktiivinen esittely Vue 3:n ydinominaisuuksista: refeistä, computed-arvoista, watchereista ja propseista.',
     },
+    category: 'other',
     tags: ['Vue 3', 'JavaScript'],
   },
   {
@@ -201,6 +236,7 @@ export const projects: ProjectLink[] = [
       en: 'Animation playground with categorised Tailwind CSS animations you can copy.',
       fi: 'Animaatiopelikenttä, jossa on luokiteltuja Tailwind CSS -animaatioita kopioitaviksi.',
     },
+    category: 'other',
     tags: ['Next.js', 'Tailwind'],
   },
   {
@@ -212,6 +248,7 @@ export const projects: ProjectLink[] = [
       en: 'Showcase of advanced border and shadow effects built with Tailwind CSS.',
       fi: 'Esittely kehittyneistä reuna- ja varjotehosteista, tehty Tailwind CSS:llä.',
     },
+    category: 'other',
     tags: ['React', 'Vite', 'Tailwind'],
   },
   {
@@ -223,6 +260,7 @@ export const projects: ProjectLink[] = [
       en: '3D model viewer and mixed reality app built with Three.js.',
       fi: '3D-mallien katselin ja sekoitetun todellisuuden sovellus, tehty Three.js:llä.',
     },
+    category: 'other',
     tags: ['JavaScript', 'Three.js'],
   },
   {
@@ -234,6 +272,7 @@ export const projects: ProjectLink[] = [
       en: 'Browser sound lab to shape bass, lead, keys and pad sounds and hear them in a beat. Learn songs in 3D, installable and works offline.',
       fi: 'Selainpohjainen äänilaboratorio bass-, lead-, keys- ja pad-äänien muokkaamiseen ja kuunteluun biitissä. Opi kappaleita 3D-näkymissä, asennettava ja toimii offline-tilassa.',
     },
+    category: 'other',
     tags: ['React', 'Three.js', 'PWA'],
   },
   {
@@ -244,6 +283,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Corsi block-tapping visuospatial memory game in English and Finnish.',
       fi: 'Corsi-palikkamuistipeli visuaalis-tilalliseen muistiin, englanniksi ja suomeksi.',
+    },
+    category: 'memory',
+    details: {
+      en: 'Watch the blocks light up and tap them back in the same order or backwards. You start with three blocks and can go longer as you succeed. Practice mode allows one replay per round.',
+      fi: 'Katso, missä järjestyksessä palikat syttyvät, ja toista järjestys etu- tai takaperin. Aloitat kolmesta palikasta ja voit pidentää sarjaa onnistuessasi. Harjoittelutilassa sarjan voi katsoa kerran uudelleen.',
     },
     tags: ['TypeScript', 'Game', 'Memory'],
   },
@@ -256,6 +300,11 @@ export const projects: ProjectLink[] = [
       en: 'Distraction-free Dual N-Back working-memory trainer in English and Finnish.',
       fi: 'Häiriötön Dual N-Back -työmuistiharjoittelija, englanniksi ja suomeksi.',
     },
+    category: 'memory',
+    details: {
+      en: 'Each trial lights a square and speaks a letter. React when the position or the letter matches the one N turns ago. Playable with the keys A and L.',
+      fi: 'Joka kierroksella syttyy ruutu ja kuuluu kirjain. Reagoi, kun paikka tai kirjain on sama kuin N kierrosta sitten. Pelattavissa A- ja L-näppäimillä.',
+    },
     tags: ['TypeScript', 'Game', 'Memory'],
   },
   {
@@ -266,6 +315,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Fast browser trainer for Stroop interference and rule switching, in English and Finnish.',
       fi: 'Nopea selainharjoittelu Stroop-häiriölle ja sääntövaihdoille, englanniksi ja suomeksi.',
+    },
+    category: 'memory',
+    details: {
+      en: 'Two drills: answer the ink colour or the written word as the rule changes, and switch between naming a shape and telling odd from even. Measures your switch cost.',
+      fi: 'Kaksi harjoitusta: vastaa musteen väri tai kirjoitettu sana säännön vaihtuessa, ja vaihtele muodon ja parillisuuden välillä. Mittaa sääntövaihdon hinnan.',
     },
     tags: ['TypeScript', 'Game', 'Cognition'],
   },
@@ -278,6 +332,11 @@ export const projects: ProjectLink[] = [
       en: 'A clean, tactile Klondike Solitaire for the browser.',
       fi: 'Puhdas ja kosketeltava Klondike-pasianssi selaimeen.',
     },
+    category: 'games',
+    details: {
+      en: 'Klondike with draw 1 or draw 3, standard, Vegas or no scoring, unlimited undo, auto-complete and three table colours.',
+      fi: 'Klondike yhden tai kolmen kortin jaolla, tavallisella, Vegas- tai ilman pisteytystä. Rajaton kumoaminen, automaattinen loppuunpeluu ja kolme pöydän väriä.',
+    },
     tags: ['TypeScript', 'Game', 'Cards'],
   },
   {
@@ -288,6 +347,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'A sharp, fast FreeCell for the browser.',
       fi: 'Terävä ja nopea FreeCell-pasianssi selaimeen.',
+    },
+    category: 'games',
+    details: {
+      en: 'Numbered deals from 1 to 1,000,000 that you can share as links, supermoves, unlimited undo and statistics.',
+      fi: 'Numeroidut jaot 1–1 000 000, jotka voi jakaa linkkinä, monen kortin siirrot, rajaton kumoaminen ja tilastot.',
     },
     tags: ['TypeScript', 'Game', 'Cards'],
   },
@@ -300,6 +364,11 @@ export const projects: ProjectLink[] = [
       en: 'A cosy potion-sorting puzzle for the browser.',
       fi: 'Viihtyisä potionlajittelupeli selaimeen.',
     },
+    category: 'games',
+    details: {
+      en: 'Pour layered liquids until each bottle holds one colour. Five modes, and every level is checked by a solver so it can always be finished.',
+      fi: 'Kaada kerroksittaisia nesteitä, kunnes jokaisessa pullossa on yhtä väriä. Viisi pelitilaa, ja ratkaisija on varmistanut, että jokainen kenttä voidaan läpäistä.',
+    },
     tags: ['TypeScript', 'Game', 'Puzzle'],
   },
   {
@@ -310,6 +379,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Sliding-block puzzle: clear the way and slide the orange block out.',
       fi: "Liukulohkopeli: raivaa tie ja liu'uta oranssi lohko ulos.",
+    },
+    category: 'games',
+    details: {
+      en: '30 puzzles, from 3 moves to 36. Slide the blocks aside to get the orange one out, and match par for three stars.',
+      fi: '30 pulmaa, 3–36 siirtoa. Siirrä lohkot sivuun, jotta oranssi pääsee ulos, ja yllä ihannetulokseen saadaksesi kolme tähteä.',
     },
     tags: ['TypeScript', 'Game', 'Puzzle'],
   },
@@ -322,6 +396,11 @@ export const projects: ProjectLink[] = [
       en: 'A calm circuit-routing puzzle on square and hex grids.',
       fi: 'Rauhallinen piirien reititys -pulma neliö- ja kuusikulmioruudukoilla.',
     },
+    category: 'games',
+    details: {
+      en: 'Turn tiles until every target gets power. Square and hex boards from 4×4 to 12×12, with optional move counter and timer.',
+      fi: 'Kääntele laattoja, kunnes kaikki kohteet saavat virtaa. Neliö- ja kuusikulmiolautoja 4×4–12×12, halutessasi siirtolaskuri ja ajastin.',
+    },
     tags: ['TypeScript', 'Game', 'Puzzle'],
   },
   {
@@ -332,6 +411,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'A minimalist Lights Out logic puzzle with an optional color-chain mode.',
       fi: 'Minimalistinen Lights Out -logiikkapulma, jossa on valinnainen värisarjatila.',
+    },
+    category: 'games',
+    details: {
+      en: 'Tapping a tile flips it and its neighbours; turn them all off. Levels from 3×3 to 6×6, hints and a colour chain mode.',
+      fi: 'Napautus kääntää laatan ja sen naapurit; sammuta ne kaikki. Kentät 3×3–6×6, vihjeet ja värisarjatila.',
     },
     tags: ['TypeScript', 'Game', 'Puzzle'],
   },
@@ -344,6 +428,11 @@ export const projects: ProjectLink[] = [
       en: 'Golf in space: drag, release, and let gravity bend the shot into the hole.',
       fi: 'Golfia avaruudessa: vedä, päästä irti ja anna painovoiman taivuttaa lyönti reikään.',
     },
+    category: 'games',
+    details: {
+      en: 'Ten hand-tuned holes, then endless generated ones, each solved by the computer before you see it.',
+      fi: 'Kymmenen käsin viritettyä väylää ja sen jälkeen loputtomasti luotuja, jotka tietokone on ratkaissut ennen kuin näet ne.',
+    },
     tags: ['TypeScript', 'Game', 'Physics'],
   },
   {
@@ -354,6 +443,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'One-button arcade game: jump orbits, dodge debris, chain sparks.',
       fi: 'Yhden napin arcade-peli: hyppää kiertoradalta toiselle, väistä roskia ja ketjuta kipinöitä.',
+    },
+    category: 'games',
+    details: {
+      en: 'Jump outward ring by ring with one button, dodge red debris and chain sparks to raise the multiplier.',
+      fi: 'Hyppää renkaalta ulommalle yhdellä napilla, väistä punaisia roskia ja ketjuta kipinöitä kertoimen kasvattamiseksi.',
     },
     tags: ['TypeScript', 'Game', 'Arcade'],
   },
@@ -366,6 +460,11 @@ export const projects: ProjectLink[] = [
       en: 'A hypnotic, minimalist isometric timing game.',
       fi: 'Hypnoottinen, minimalistinen isometrinen ajoituspeli.',
     },
+    category: 'games',
+    details: {
+      en: 'Drop each sliding block onto the tower. The overhang is cut off, and perfect drops climb a chord scale.',
+      fi: 'Pudota liukuva palikka tornin päälle. Yli jäävä osa leikkautuu pois, ja täydelliset pudotukset nousevat sointuasteikolla.',
+    },
     tags: ['TypeScript', 'Game'],
   },
   {
@@ -376,6 +475,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'A calm, dark radar of the aircraft above you, for Lively Wallpaper.',
       fi: 'Rauhallinen, tumma tutka yläpuolellasi lentävistä koneista Lively Wallpaper -taustakuvaksi.',
+    },
+    category: 'wallpapers',
+    details: {
+      en: 'Shows nearby aircraft around your chosen location, with adjustable search radius and accent colour. Install the package or paste the address into Lively.',
+      fi: 'Näyttää lähistön lentokoneet valitsemasi sijainnin ympärillä, säädettävällä säteellä ja korostusvärillä. Asenna paketti tai liitä osoite Livelyyn.',
     },
     tags: ['TypeScript', 'Wallpaper', 'Canvas'],
   },
@@ -388,6 +492,11 @@ export const projects: ProjectLink[] = [
       en: 'Real-time wireframe of the inner solar system for Lively Wallpaper.',
       fi: 'Reaaliaikainen lankamallinen sisäisen aurinkokunnan esitys Lively Wallpaper -taustakuvaksi.',
     },
+    category: 'wallpapers',
+    details: {
+      en: 'A top-down wireframe of the inner solar system in real time, with adjustable accent colour, orbit lines, labels and zoom.',
+      fi: 'Sisäinen aurinkokunta ylhäältä reaaliajassa. Korostusväriä, ratoja, nimiä ja suurennusta voi säätää.',
+    },
     tags: ['TypeScript', 'Wallpaper', 'Canvas'],
   },
   {
@@ -398,6 +507,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Calm text wallpaper for Lively: your recent GitHub commits drifting across matte black.',
       fi: 'Rauhallinen teksti-taustakuva Lively-ohjelmaan: viimeisimmät GitHub-commitit leijailevat mattamustalla.',
+    },
+    category: 'wallpapers',
+    details: {
+      en: 'Your recent GitHub commits or your own lines drift slowly towards the horizon. Hover a line to pause and brighten it.',
+      fi: 'Viimeisimmät GitHub-commitit tai omat rivisi lipuvat hitaasti kohti horisonttia. Rivi pysähtyy ja kirkastuu, kun viet hiiren sen päälle.',
     },
     tags: ['TypeScript', 'Wallpaper'],
   },
@@ -410,6 +524,11 @@ export const projects: ProjectLink[] = [
       en: 'Quiet topographic ring print wallpaper for Lively Wallpaper.',
       fi: 'Hiljainen topografinen renkaskuviotaustakuva Lively Wallpaper -ohjelmaan.',
     },
+    category: 'wallpapers',
+    details: {
+      en: 'Your cursor leaves ripples and ink lines that build into a topographic print through the day and clear overnight.',
+      fi: 'Kursori jättää väreitä ja musteviivoja, joista kertyy päivän aikana topografinen kuvio. Yöllä sivu tyhjenee.',
+    },
     tags: ['TypeScript', 'Wallpaper', 'Canvas'],
   },
   {
@@ -420,6 +539,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Northern lights wallpaper for Lively, driven by live NOAA space weather and local cloud cover.',
       fi: 'Revontulitaustakuva Lively-ohjelmaan, ohjattuna NOAA:n avaruussäätiedoilla ja paikallisella pilvisyydellä.',
+    },
+    category: 'wallpapers',
+    details: {
+      en: 'Northern lights that follow live NOAA space weather and the cloud cover at your location. No API keys needed.',
+      fi: 'Revontulet, jotka seuraavat NOAA:n reaaliaikaista avaruussäätä ja sijaintisi pilvisyyttä. API-avaimia ei tarvita.',
     },
     tags: ['TypeScript', 'Wallpaper', 'Canvas'],
   },
@@ -432,6 +556,11 @@ export const projects: ProjectLink[] = [
       en: 'A soothing falling-sand sandbox built with Vite, TypeScript and Canvas.',
       fi: 'Rauhoittava putoavan hiekan hiekkalaatikko, tehty Viten, TypeScriptin ja Canvasin avulla.',
     },
+    category: 'games',
+    details: {
+      en: 'Paint sand, water, oil, wood and fire and watch them react. No goals.',
+      fi: 'Maalaa hiekkaa, vettä, öljyä, puuta ja tulta ja katso, miten ne reagoivat. Ei tavoitteita.',
+    },
     tags: ['TypeScript', 'Vite', 'Canvas'],
   },
   {
@@ -442,6 +571,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Dark topographic, audio-reactive wallpaper for Lively Wallpaper.',
       fi: 'Tumma topografinen, ääneen reagoiva taustakuva Lively Wallpaper -ohjelmaan.',
+    },
+    category: 'wallpapers',
+    details: {
+      en: 'Slow contour lines with rings that move to your music and terrain that parts around the cursor. Audio needs the packaged version.',
+      fi: 'Hitaita korkeuskäyriä, joiden läpi renkaat liikkuvat musiikin tahdissa ja maasto väistää kursoria. Ääni vaatii pakettiversion.',
     },
     tags: ['TypeScript', 'Wallpaper', 'Audio'],
   },
@@ -454,6 +588,11 @@ export const projects: ProjectLink[] = [
       en: 'A calm wireframe wallpaper for Lively Wallpaper: CPU, RAM, GPU and the current track.',
       fi: 'Rauhallinen lankamallinen taustakuva Lively Wallpaperiin: prosessori, muisti, näytönohjain ja nykyinen kappale.',
     },
+    category: 'wallpapers',
+    details: {
+      en: 'Wireframe columns for CPU, RAM and GPU load and the current track. System data needs the packaged version.',
+      fi: 'Lankamallipylväät prosessorin, muistin ja näytönohjaimen kuormalle sekä nykyinen kappale. Järjestelmätiedot vaativat pakettiversion.',
+    },
     tags: ['TypeScript', 'Wallpaper'],
   },
   {
@@ -464,6 +603,11 @@ export const projects: ProjectLink[] = [
     description: {
       en: 'Calm terminal-style weather wallpaper for Lively Wallpaper.',
       fi: 'Rauhallinen terminaalityylinen säätaustakuva Lively Wallpaperiin.',
+    },
+    category: 'wallpapers',
+    details: {
+      en: 'Live weather as ASCII, the true position of the sun and moon, a clock and workday progress.',
+      fi: 'Reaaliaikainen sää ASCII-grafiikkana, auringon ja kuun todellinen sijainti, kello ja työpäivän eteneminen.',
     },
     tags: ['TypeScript', 'Wallpaper'],
   },
@@ -476,6 +620,7 @@ export const projects: ProjectLink[] = [
       en: 'Plan your desk and room in 3D: drop in glTF scans, test layouts, check monitor angles and standing desk clearance.',
       fi: 'Suunnittele pöytä ja huone 3D:nä: lisää glTF-skannauksia, kokeile asetteluja, tarkista näyttökulmat ja seisomapöydän vapaa tila.',
     },
+    category: 'other',
     tags: ['TypeScript', 'Three.js', '3D'],
   },
   {
@@ -487,6 +632,7 @@ export const projects: ProjectLink[] = [
       en: 'A calm, brutalist status board for a vertical second monitor.',
       fi: 'Rauhallinen, brutalistinen tilatietonäkymä pystysuoraan toiseen näyttöön.',
     },
+    category: 'other',
     tags: ['JavaScript', 'Dashboard'],
   },
   {
@@ -498,9 +644,16 @@ export const projects: ProjectLink[] = [
       en: 'Get notified when a good window opens for aurora watching, yard work, commuting and more.',
       fi: 'Saat ilmoituksen, kun hyvä sää avautuu revontulten katseluun, pihatöihin, työmatkaan ja muuhun.',
     },
+    category: 'other',
     tags: ['JavaScript', 'Weather'],
   },
 ];
+
+/** Projects by category, in the order the groups are shown */
+export const projectGroups = (['memory', 'games', 'wallpapers', 'other'] as const).map((id) => ({
+  id,
+  projects: projects.filter((project) => project.category === id),
+}));
 
 /** Remaining social links, shown after the projects */
 export const otherLinks: SocialLink[] = [

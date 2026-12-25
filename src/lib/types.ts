@@ -1,6 +1,8 @@
 export type Language = 'en' | 'fi';
 
-export type NavLinkId = 'home' | 'repositories' | 'contact';
+export type ProjectCategory = 'memory' | 'games' | 'wallpapers' | 'other';
+
+export type NavLinkId = 'home' | 'projects' | 'repositories' | 'contact';
 
 export interface NavLink {
   id: NavLinkId;
@@ -18,6 +20,9 @@ export interface SocialLink {
 export interface ProjectLink extends SocialLink {
   description: Record<Language, string>;
   tags: string[];
+  category: ProjectCategory;
+  /** Longer text for the projects page */
+  details?: Record<Language, string>;
   /** Source repository */
   repo: string;
 }

@@ -29,6 +29,17 @@ test('personal projects accordion opens and closes', async ({page}) => {
   await expect(toggle).toHaveAttribute('aria-expanded', 'false');
 });
 
+test('projects page lists the groups in detail', async ({page}) => {
+  await page.getByRole('link', {name: 'View games and other projects'}).click();
+
+  await expect(page).toHaveURL(/\/projects$/);
+  for (const name of ['Memory games', 'Games', 'Lively wallpapers', 'Other projects']) {
+    await expect(page.getByRole('heading', {level: 2, name, exact: true})).toBeVisible();
+  }
+  await expect(page.locator('#memory').getByRole('heading', {level: 3})).toHaveCount(4);
+  await expect(page.locator('#wallpapers').getByRole('heading', {level: 3})).toHaveCount(8);
+});
+
 test('language toggle switches the page to Finnish', async ({page}) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 

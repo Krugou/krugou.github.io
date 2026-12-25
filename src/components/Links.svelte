@@ -1,9 +1,16 @@
 <script lang="ts">
+  import {resolve} from '$app/paths';
   import {fly, slide} from 'svelte/transition';
   import {onMount} from 'svelte';
   import type {Component} from 'svelte';
   import type {ProjectLink, SocialLink} from '../lib/types.js';
-  import {featuredProject, otherLinks, primaryLinks, projects} from '../lib/links.js';
+  import {
+    featuredProject,
+    otherLinks,
+    primaryLinks,
+    projectGroups,
+    projects,
+  } from '../lib/links.js';
   import {getParticleBudget, motionDuration, whenIdle} from '../lib/device.js';
   import {language} from '../lib/stores.js';
   import {t} from '../lib/i18n.js';
@@ -165,8 +172,16 @@
           class="space-y-4"
           transition:slide={{duration: motionDuration(300)}}
         >
-          {#each projects as project, i (project.title)}
-            {@render projectCard(project, i, false)}
+          <a href={resolve('/projects')} class="block text-center text-sm underline">
+            {$t.projectsPage.seeAll}
+          </a>
+          {#each projectGroups as group (group.id)}
+            <h2 class="pt-2 text-sm font-semibold tracking-wide uppercase">
+              {$t.groups[group.id].name} ({group.projects.length})
+            </h2>
+            {#each group.projects as project, i (project.title)}
+              {@render projectCard(project, i, false)}
+            {/each}
           {/each}
         </div>
       {/if}

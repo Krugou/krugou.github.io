@@ -21,7 +21,7 @@
       return href;
     }
 
-    if (href === '/' || href === '/repositories') {
+    if (href === '/' || href === '/projects' || href === '/repositories') {
       return resolve(href);
     }
 

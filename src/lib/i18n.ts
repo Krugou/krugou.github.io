@@ -1,6 +1,6 @@
 import {derived} from 'svelte/store';
 import {language} from './stores.js';
-import type {Language, NavLinkId} from './types.js';
+import type {Language, NavLinkId, ProjectCategory} from './types.js';
 
 const en = {
   skipToContent: 'Skip to content',
@@ -8,6 +8,7 @@ const en = {
   nav: {
     links: {
       home: {text: 'Home', ariaLabel: 'Navigate to home page'},
+      projects: {text: 'Projects', ariaLabel: 'View games and other projects'},
       repositories: {text: 'Repositories', ariaLabel: 'View code repositories'},
       contact: {text: 'Contact', ariaLabel: 'Contact me'},
     } satisfies Record<NavLinkId, {text: string; ariaLabel: string}>,
@@ -32,6 +33,23 @@ const en = {
     emailAriaLabel: 'Send email to Aleksi Nokelainen',
     builtOn: 'Built on',
     buildDateError: 'Build date unavailable',
+  },
+  groups: {
+    memory: {name: 'Memory games', intro: 'Short exercises for memory and attention.'},
+    games: {name: 'Games', intro: 'Puzzles, cards, arcade and adventure in the browser.'},
+    wallpapers: {
+      name: 'Lively wallpapers',
+      intro: 'Animated desktop backgrounds for the free Lively Wallpaper app on Windows.',
+    },
+    other: {name: 'Other projects', intro: 'Tools, demos and everything else.'},
+  } satisfies Record<ProjectCategory, {name: string; intro: string}>,
+  projectsPage: {
+    pageTitle: 'Games and projects | Aleksi Nokelainen',
+    pageDescription:
+      'Memory games, games, Lively wallpapers and other projects by Aleksi Nokelainen.',
+    heading: 'Games and projects',
+    open: 'Open',
+    seeAll: 'See all with details',
   },
   repos: {
     pageTitle: 'GitHub Repositories | Aleksi Nokelainen',
@@ -64,6 +82,7 @@ const fi: Strings = {
   nav: {
     links: {
       home: {text: 'Etusivu', ariaLabel: 'Siirry etusivulle'},
+      projects: {text: 'Projektit', ariaLabel: 'Katso pelit ja muut projektit'},
       repositories: {text: 'Repositoriot', ariaLabel: 'Katso koodivarastot'},
       contact: {text: 'Yhteystiedot', ariaLabel: 'Ota yhteyttä'},
     },
@@ -88,6 +107,22 @@ const fi: Strings = {
     emailAriaLabel: 'Lähetä sähköpostia Aleksi Nokelaiselle',
     builtOn: 'Rakennettu',
     buildDateError: 'Rakennuspäivämäärä ei saatavilla',
+  },
+  groups: {
+    memory: {name: 'Muistipelit', intro: 'Lyhyitä harjoituksia muistille ja tarkkaavaisuudelle.'},
+    games: {name: 'Pelit', intro: 'Pulmia, kortteja, arcadea ja seikkailua selaimessa.'},
+    wallpapers: {
+      name: 'Lively-taustakuvat',
+      intro: 'Animoituja työpöydän taustoja ilmaiseen Lively Wallpaper -ohjelmaan Windowsille.',
+    },
+    other: {name: 'Muut projektit', intro: 'Työkaluja, demoja ja kaikkea muuta.'},
+  },
+  projectsPage: {
+    pageTitle: 'Pelit ja projektit | Aleksi Nokelainen',
+    pageDescription: 'Aleksi Nokelaisen muistipelit, pelit, Lively-taustakuvat ja muut projektit.',
+    heading: 'Pelit ja projektit',
+    open: 'Avaa',
+    seeAll: 'Katso kaikki tarkemmin',
   },
   repos: {
     pageTitle: 'GitHub-repositoriot | Aleksi Nokelainen',
