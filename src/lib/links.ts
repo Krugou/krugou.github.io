@@ -647,6 +647,134 @@ export const projects: ProjectLink[] = [
     category: 'other',
     tags: ['JavaScript', 'Weather'],
   },
+  {
+    title: 'Delta Matrix',
+    url: 'https://krugou.github.io/delta-matrix/',
+    icon: icon('icons/delta-matrix.svg'),
+    repo: 'https://github.com/Krugou/delta-matrix',
+    description: {
+      en: 'A minimalist visual memory game in English and Finnish.',
+      fi: 'Pelkistetty visuaalinen muistipeli englanniksi ja suomeksi.',
+    },
+    category: 'memory',
+    details: {
+      en: 'Rebuild a flashed pattern, or in Delta mode mark only the tiles that changed. Grids grow from 3×3 to 7×7.',
+      fi: 'Rakenna välähtänyt kuvio uudelleen, tai merkitse Delta-tilassa vain muuttuneet ruudut. Ruudukko kasvaa 3×3:sta 7×7:ään.',
+    },
+    tags: ['TypeScript', 'Game', 'Memory'],
+  },
+  {
+    title: '2048 Tactical',
+    url: 'https://krugou.github.io/2048-tactical/',
+    icon: icon('icons/2048-tactical.svg'),
+    repo: 'https://github.com/Krugou/2048-tactical',
+    description: {
+      en: 'A crisp take on 2048 with an optional tactical mode, in English and Finnish.',
+      fi: 'Terävä versio 2048:sta valinnaisella taktisella tilalla, englanniksi ja suomeksi.',
+    },
+    category: 'games',
+    details: {
+      en: 'Pure 2048, or a tactical mode where the board changes every ten moves with doubling cells and stones, and big merges earn an undo.',
+      fi: 'Puhdas 2048 tai taktinen tila, jossa lauta muuttuu kymmenen siirron välein tuplausruutuineen ja kivineen, ja isot yhdistämiset antavat kumoamisen.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Minimal Sokoban',
+    url: 'https://krugou.github.io/minimal-sokoban/',
+    icon: icon('icons/minimal-sokoban.svg'),
+    repo: 'https://github.com/Krugou/minimal-sokoban',
+    description: {
+      en: 'A clean crate-pushing puzzle in English and Finnish.',
+      fi: 'Selkeä laatikontyöntöpulma englanniksi ja suomeksi.',
+    },
+    category: 'games',
+    details: {
+      en: '30 levels, each proven solvable by a solver that also sets the par. Unlimited undo, star ratings and saved progress.',
+      fi: '30 kenttää, joista jokaisen ratkaisija on todistanut läpäistäväksi ja asettanut ihannetuloksen. Rajaton kumoaminen, tähtiarvosanat ja tallentuva eteneminen.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Zero-Guess Minesweeper',
+    url: 'https://krugou.github.io/zero-guess-minesweeper/',
+    icon: icon('icons/zero-guess-minesweeper.svg'),
+    repo: 'https://github.com/Krugou/zero-guess-minesweeper',
+    description: {
+      en: 'Minesweeper where every board can be solved by logic alone.',
+      fi: 'Miinaharava, jossa jokaisen laudan voi ratkaista pelkällä logiikalla.',
+    },
+    category: 'games',
+    details: {
+      en: 'No 50/50 guesses: a solver clears every board before you see it. Three sizes or a custom board, and speedrun times without flags.',
+      fi: 'Ei 50/50-arvauksia: ratkaisija selvittää jokaisen laudan ennen kuin näet sen. Kolme kokoa tai oma lauta sekä liputtomat nopeusajat.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Pixel Logic',
+    url: 'https://krugou.github.io/pixel-logic/',
+    icon: icon('icons/pixel-logic.svg'),
+    repo: 'https://github.com/Krugou/pixel-logic',
+    description: {
+      en: 'A nonogram (picross) puzzle in Finnish and English.',
+      fi: 'Ruudukkologiikka eli nonogrammi suomeksi ja englanniksi.',
+    },
+    category: 'games',
+    details: {
+      en: '28 hand-drawn pictures from 5×5 to 15×15 plus a generator, all solvable by logic alone. Play relaxed or with three lives against the clock.',
+      fi: '28 käsin piirrettyä kuvaa koossa 5×5–15×15 sekä generaattori, kaikki ratkaistavissa logiikalla. Pelaa rauhassa tai kolmella elämällä kelloa vastaan.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Word & Code',
+    url: 'https://krugou.github.io/word-and-code/',
+    icon: icon('icons/word-and-code.svg'),
+    repo: 'https://github.com/Krugou/word-and-code',
+    description: {
+      en: 'A word ladder and a codebreaker in English and Finnish.',
+      fi: 'Sanatikkaat ja koodinmurtopeli englanniksi ja suomeksi.',
+    },
+    category: 'games',
+    details: {
+      en: 'Change one letter at a time to reach the target word, or deduce a hidden symbol code. Daily and random puzzles, hints and statistics.',
+      fi: 'Vaihda yksi kirjain kerrallaan kohdesanaan asti tai päättele piilotettu merkkikoodi. Päivän ja satunnaiset pulmat, vihjeet ja tilastot.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Signal Tuner',
+    url: 'https://krugou.github.io/signal-tuner/',
+    icon: icon('icons/signal-tuner.svg'),
+    repo: 'https://github.com/Krugou/signal-tuner',
+    description: {
+      en: 'A calm oscilloscope puzzle in English and Finnish.',
+      fi: 'Rauhallinen oskilloskooppipulma englanniksi ja suomeksi.',
+    },
+    category: 'games',
+    details: {
+      en: 'Turn the dials until your wave runs inside the target band and hold it there. Amplitude, harmonics, noise and drift arrive as you go.',
+      fi: 'Kierrä säätimiä, kunnes aaltosi kulkee tavoitekaistan sisällä, ja pidä se siellä. Amplitudi, yliaalto, kohina ja ryömintä tulevat mukaan vähitellen.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
+  {
+    title: 'Transit Lines',
+    url: 'https://krugou.github.io/transit-lines/',
+    icon: icon('icons/transit-lines.svg'),
+    repo: 'https://github.com/Krugou/transit-lines',
+    description: {
+      en: 'A calm, minimalist metro puzzle in English and Finnish.',
+      fi: 'Rauhallinen, pelkistetty metropulma englanniksi ja suomeksi.',
+    },
+    category: 'games',
+    details: {
+      en: 'Draw metro lines between stations and keep platforms from overflowing. Every week brings a new train and an upgrade of your choice.',
+      fi: 'Piirrä metrolinjoja asemien välille ja estä laitureita täyttymästä. Joka viikko saat uuden junan ja valitsemasi päivityksen.',
+    },
+    tags: ['TypeScript', 'Game', 'Puzzle'],
+  },
 ];
 
 /** Projects by category, in the order the groups are shown */

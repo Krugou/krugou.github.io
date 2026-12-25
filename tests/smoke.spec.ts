@@ -36,7 +36,7 @@ test('projects page lists the groups in detail', async ({page}) => {
   for (const name of ['Memory games', 'Games', 'Lively wallpapers', 'Other projects']) {
     await expect(page.getByRole('heading', {level: 2, name, exact: true})).toBeVisible();
   }
-  await expect(page.locator('#memory').getByRole('heading', {level: 3})).toHaveCount(4);
+  await expect(page.locator('#memory').getByRole('heading', {level: 3})).toHaveCount(5);
   await expect(page.locator('#wallpapers').getByRole('heading', {level: 3})).toHaveCount(8);
   await expect(page.getByRole('link', {name: /Visit the party page/})).toHaveCount(3);
 });
