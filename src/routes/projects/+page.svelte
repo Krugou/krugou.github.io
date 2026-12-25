@@ -1,5 +1,5 @@
 <script lang="ts">
-  import {featuredProject, projectGroups} from '../../lib/links.js';
+  import {featuredProject, listingSites, projectGroups} from '../../lib/links.js';
   import {language} from '../../lib/stores.js';
   import {t} from '../../lib/i18n.js';
 
@@ -31,6 +31,14 @@
     <section id={group.id} aria-labelledby="{group.id}-heading" class="scroll-mt-20 pt-10">
       <h2 id="{group.id}-heading" class="text-2xl font-semibold">{$t.groups[group.id].name}</h2>
       <p class="mt-1">{$t.groups[group.id].intro}</p>
+      {#if listingSites[group.id]}
+        <a
+          href={listingSites[group.id]}
+          class="mt-3 inline-block rounded-full border border-white/50 px-4 py-2 text-sm font-semibold"
+        >
+          {$t.projectsPage.ownSite}: {$t.groups[group.id].name} →
+        </a>
+      {/if}
 
       <ul class="mt-4 grid gap-4 md:grid-cols-2">
         {#each group.projects as project (project.title)}

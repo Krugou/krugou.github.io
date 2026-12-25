@@ -38,6 +38,7 @@ test('projects page lists the groups in detail', async ({page}) => {
   }
   await expect(page.locator('#memory').getByRole('heading', {level: 3})).toHaveCount(4);
   await expect(page.locator('#wallpapers').getByRole('heading', {level: 3})).toHaveCount(8);
+  await expect(page.getByRole('link', {name: /Visit the party page/})).toHaveCount(3);
 });
 
 test('language toggle switches the page to Finnish', async ({page}) => {

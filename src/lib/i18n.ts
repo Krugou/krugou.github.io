@@ -50,6 +50,7 @@ const en = {
     heading: 'Games and projects',
     open: 'Open',
     seeAll: 'See all with details',
+    ownSite: 'Visit the party page',
   },
   repos: {
     pageTitle: 'GitHub Repositories | Aleksi Nokelainen',
@@ -123,6 +124,7 @@ const fi: Strings = {
     heading: 'Pelit ja projektit',
     open: 'Avaa',
     seeAll: 'Katso kaikki tarkemmin',
+    ownSite: 'Käy bilesivulla',
   },
   repos: {
     pageTitle: 'GitHub-repositoriot | Aleksi Nokelainen',

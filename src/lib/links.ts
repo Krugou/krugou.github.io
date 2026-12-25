@@ -655,6 +655,13 @@ export const projectGroups = (['memory', 'games', 'wallpapers', 'other'] as cons
   projects: projects.filter((project) => project.category === id),
 }));
 
+/** Groups that also have their own listing site, each in its own repository */
+export const listingSites: Partial<Record<ProjectLink['category'], string>> = {
+  memory: 'https://krugou.github.io/memory-games/',
+  games: 'https://krugou.github.io/browser-games/',
+  wallpapers: 'https://krugou.github.io/lively-wallpapers/',
+};
+
 /** Remaining social links, shown after the projects */
 export const otherLinks: SocialLink[] = [
   {title: 'Threads', url: 'https://threads.net/krugou', icon: icon('icons/threads.svg')},
