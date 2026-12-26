@@ -366,8 +366,8 @@ export const projects: ProjectLink[] = [
     },
     category: 'games',
     details: {
-      en: 'Pour layered liquids until each bottle holds one colour. Five modes, and every level is checked by a solver so it can always be finished.',
-      fi: 'Kaada kerroksittaisia nesteitä, kunnes jokaisessa pullossa on yhtä väriä. Viisi pelitilaa, ja ratkaisija on varmistanut, että jokainen kenttä voidaan läpäistä.',
+      en: 'Pour layered liquids until each bottle holds one colour. Eight modes, and every level is checked by a solver so it can always be finished.',
+      fi: 'Kaada kerroksittaisia nesteitä, kunnes jokaisessa pullossa on yhtä väriä. Kahdeksan pelitilaa, ja ratkaisija on varmistanut, että jokainen kenttä voidaan läpäistä.',
     },
     tags: ['TypeScript', 'Game', 'Puzzle'],
   },
