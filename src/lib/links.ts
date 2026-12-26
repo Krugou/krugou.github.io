@@ -356,7 +356,7 @@ export const projects: ProjectLink[] = [
     tags: ['TypeScript', 'Game', 'Cards'],
   },
   {
-    title: 'Alchemy Sort',
+    title: "Krugou's Alchemy Sort",
     url: 'https://krugou.github.io/alchemy-sort/',
     icon: icon('icons/alchemy-sort.svg'),
     repo: 'https://github.com/Krugou/alchemy-sort',
